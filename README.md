@@ -1,7 +1,7 @@
 # SmartStudy – Aplikacja do organizacji nauki i zarządzania zadaniami
 
 **Cel projektu:** Wspomaganie studentów w planowaniu nauki, zarządzaniu zadaniami przypisanymi do przedmiotów, pilnowaniu terminów oraz monitorowaniu postępów i produktywności.  
-**Zakres docelowy:** Ocena 4.0 (funkcjonalności podstawowe + rozszerzone)  
+**Zakres docelowy:**  (funkcjonalności podstawowe + rozszerzone)  
 **Zespół:**
 - **Backend (Wojtek):**  – architektura FastAPI, baza danych SQLite/SQLAlchemy, autoryzacja, endpointy CRUD, sesje nauki, cele oraz raporty.
 - **Frontend (Bartosz):**  – interfejs HTML/CSS/Bootstrap, komunikacja z API (`fetch()`), kalendarz, dashboard z wykresami (Chart.js).
