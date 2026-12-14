@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+sqlalchemy
+greenlet
+aiosqlite
+pydantic
+email-validator
