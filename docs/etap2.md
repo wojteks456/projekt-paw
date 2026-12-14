@@ -80,7 +80,7 @@
   "email": "wojtek@example.com",
   "created_at": "2026-12-14T15:10:06.380873"
 }
-
+```
 ### 2.3. Dodanie przedmiotu (`POST /api/subjects`)
 **Nagłówek:** `X-User-Id: 2`  
 **Żądanie (Body JSON):**
@@ -246,12 +246,12 @@
 Testy przeprowadzono lokalnie za pomocą interaktywnej dokumentacji **Swagger UI** (`http://127.0.0.1:8000/docs`) oraz bazy SQLite (`smartstudy.db`):
 
 * **Przetestowane pozytywnie (poprawne dane i kody `200`/`201`):**
-  * `/api/auth/register`, `/api/auth/login`, `/api/auth/me`
-  * `/api/subjects` (`GET`, `POST`, `PUT`, `DELETE`)
-  * `/api/tasks` (`GET` bez filtrów oraz z filtrami `subject_id` i `status`, `GET /summary`, `POST`, `PUT`, `DELETE`)
-  * `/api/sessions` (`GET`, `POST`), `/api/goals` (`GET`, `POST`), `/api/reports/summary` (`GET`)
+* rejestracja i logowanie (POST /api/auth/register, POST /api/auth/login)
+* dodanie przedmiotu (POST /api/subjects)
+* dodanie zadania (POST /api/tasks) i podsumowanie zadań (GET /api/tasks/summary)
+* dodanie sesji nauki (POST /api/sessions) — na screenie widać, że początkowo poszło z 404 ("Przedmiot nie istnieje."), a w pliku jest już przykład z 201
+* utworzenie celu i podgląd celów (POST /api/goals, GET /api/goals)
+* raport podsumowujący (GET /api/reports/summary)
 * **Przetestowane przypadki błędów i walidacji:**
-  * `401 Unauthorized` – próba wywołania chronionego endpointu bez nagłówka `X-User-Id`.
   * `404 Not Found` – próba edycji lub usunięcia nieistniejącego zasobu (lub należącego do innego użytkownika).
-  * `409 Conflict` – próba rejestracji użytkownika na zajęty adres e-mail lub login.
   * `422 Unprocessable Entity` – przesłanie niepoprawnych danych wejściowych (np. pusty tytuł, niepoprawny format koloru hex, `end_date < start_date`).
