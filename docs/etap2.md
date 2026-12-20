@@ -253,6 +253,7 @@ Testy przeprowadzono lokalnie za pomocą interaktywnej dokumentacji **Swagger UI
 * dodanie sesji nauki (POST /api/sessions)
 * utworzenie celu i podgląd celów (POST /api/goals, GET /api/goals)
 * raport podsumowujący (GET /api/reports/summary)
+
 * **Przetestowane przypadki błędów i walidacji:**
   * `404 Not Found` – próba edycji lub usunięcia nieistniejącego zasobu (lub należącego do innego użytkownika).
   * `422 Unprocessable Entity` – przesłanie niepoprawnych danych wejściowych (np. pusty tytuł, niepoprawny format koloru hex, `end_date < start_date`).
