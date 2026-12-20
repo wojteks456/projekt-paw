@@ -81,6 +81,7 @@
   "created_at": "2026-12-14T15:10:06.380873"
 }
 ```
+
 ### 2.3. Dodanie przedmiotu (`POST /api/subjects`)
 **Nagłówek:** `X-User-Id: 2`  
 **Żądanie (Body JSON):**
