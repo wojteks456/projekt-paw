@@ -250,7 +250,7 @@ Testy przeprowadzono lokalnie za pomocą interaktywnej dokumentacji **Swagger UI
 * rejestracja i logowanie (POST /api/auth/register, POST /api/auth/login)
 * dodanie przedmiotu (POST /api/subjects)
 * dodanie zadania (POST /api/tasks) i podsumowanie zadań (GET /api/tasks/summary)
-* dodanie sesji nauki (POST /api/sessions) — na screenie widać, że początkowo poszło z 404 ("Przedmiot nie istnieje."), a w pliku jest już przykład z 201
+* dodanie sesji nauki (POST /api/sessions)
 * utworzenie celu i podgląd celów (POST /api/goals, GET /api/goals)
 * raport podsumowujący (GET /api/reports/summary)
 * **Przetestowane przypadki błędów i walidacji:**
