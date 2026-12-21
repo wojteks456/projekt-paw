@@ -258,3 +258,5 @@ Endpoint `GET /api/tasks` obsługuje jednoczesne wyszukiwanie tekstowe (`q`), fi
 ## 5. Repozytorium projektu (GitHub)
 
 * **Link do aktualnego repozytorium:** [https://github.com/wojteks456/projekt-paw](https://github.com/wojteks456/projekt-paw)
+
+* <img width="475" height="421" alt="image" src="https://github.com/user-attachments/assets/04654818-4c41-43ed-b61f-b4955bde780f" />
