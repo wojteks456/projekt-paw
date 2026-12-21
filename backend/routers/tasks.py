@@ -14,6 +14,7 @@ router = APIRouter(prefix="/api/tasks", tags=["Zadania"])
 
 @router.get("", response_model=list[TaskResponse])
 async def list_tasks(
+    q: str | None = Query(default=None, description="Szukaj po tytule lub opisie"),
     subject_id: int | None = None,
     status_filter: Literal["todo", "in_progress", "done"] | None = Query(default=None, alias="status"),
     due_before: datetime | None = None,
@@ -21,6 +22,9 @@ async def list_tasks(
     user: User = Depends(get_current_user),
 ):
     stmt = select(Task).where(Task.user_id == user.id)
+    if q:
+        pattern = f"%{q.strip()}%"
+        stmt = stmt.where((Task.title.ilike(pattern)) | (Task.description.ilike(pattern)))
     if subject_id is not None:
         stmt = stmt.where(Task.subject_id == subject_id)
     if status_filter is not None:
